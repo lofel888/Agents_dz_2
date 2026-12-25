@@ -22,7 +22,7 @@
  
 ## Recall@k и выбор k
  
-![recall@k](img/recall.png)
+![recall@k](recall@k.png)
  
 | k | по строкам | по 400 символов |
 |---|---|---|
