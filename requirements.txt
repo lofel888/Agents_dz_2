@@ -1,0 +1,10 @@
+requests
+pydantic
+python-dotenv
+numpy
+pandas
+matplotlib
+pymilvus
+milvus-lite>=2.5.1,<3.0
+pypdf
+jupyter
